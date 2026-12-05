@@ -1,5 +1,5 @@
 # 💫 About Me:
-java expert <br><br>new bie in cybersecurity from 25/08/26 <br>
+I think 
 
 
 # 💻 Tech Stack:
